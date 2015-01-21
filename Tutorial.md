@@ -36,8 +36,6 @@ Buying:
 1. Open the shop
 2. Click an item in YOUR inventory to add it.
 
-![]([![Gyazo](http://i.gyazo.com/82a749e0a9e6518a348cfa922be72fb8.gif)](http://gyazo.com/82a749e0a9e6518a348cfa922be72fb8))
-
 Done!
 
 Selling:
@@ -45,4 +43,12 @@ Selling:
 1. Open the Shop
 2. Change to Selling part of shop
 
+[![Gyazo](http://i.gyazo.com/9471331b25995d8b623a9ebd7321e3d9.png)](http://gyazo.com/9471331b25995d8b623a9ebd7321e3d9)
 
+3. Click an item in YOUR inventory to add it.
+OR
+3. Click "Add Item" to search for an item that you wish to add.
+
+[![Gyazo](http://i.gyazo.com/9f5b9f950bcfda8a5e6f54afb1a9e9d1.png)](http://gyazo.com/9f5b9f950bcfda8a5e6f54afb1a9e9d1)
+
+Done!
