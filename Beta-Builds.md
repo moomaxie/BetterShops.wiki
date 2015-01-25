@@ -1,5 +1,7 @@
 # Beta Builds
 
+**BETA TESTING IS LIVE**
+
 During beta tests check back here for the latest beta.
 
 Latest Beta: [1.5.0 Beta 1](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
