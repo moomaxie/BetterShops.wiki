@@ -4,5 +4,5 @@
 
 Here is where you can find ALL information about [Better Shops](http://dev.bukkit.org/bukkit-plugins/better-shops/)
 
-Click a link to learn more about the plugin
+Click a link on the right to learn more about the plugin
 
