@@ -1,0 +1,77 @@
+### v1.4.1:
+* WorldGuard add-on
+* NPCs can now spawn in regions with mob-spawning disabled (WorldGuard)
+* Use of allow-shop flag (WorldGuard)
+* Ability for players to pay to create shops (configurable)
+* Permission to bypass paying to make a shop "bettershops.shop.creationcost"
+* Setting up for API (not tested/no documentation - yet)
+* Configuration files now update automatically depending on version.
+* Checkout System math is fixed
+* Added a new command "/bs"
+* Added In-game configuration changes "/bs config"
+* /sremove now removes a shop even if the NPC is vanished
+* bug fixes
+
+* Erased all knowledge of The Event
+
+### v1.4.0:
+* Official update to 1.8
+* Prices can now have decimals (Ex: $1.95)
+* Shop rearrangement options
+* Checkout System for buying items
+* Anvil use for 1.8 Fixed
+* Performance improvements for NPCs
+* Fixed bug making some items have negative amounts when collecting stock
+
+* Erased all knowledge of The Event
+
+
+### v 1.3.3:
+* GREATLY improved performance (Especially with NPCs)
+* Can now sell items less than asked amount
+* Bug Fixes
+* Shop stays open after adding items to it (finally)
+
+### v 1.3.2:
+* Improved Server Performance With NPCs
+* Fixed Some Bugs
+* Allows cursor to not move to the center of the screen
+* Other Enhances
+
+### v 1.3.1:
+* Everything from 1.3.0
+* Fixed Infinite Stock bugs
+* Other Minor Fixes
+
+### v 1.3.0:
+* Multi-Version support, currently supports 1.7.9 - 1.8
+* Added Server Shop Feature & Permission
+* Added NPC Shop Feature & Permission
+* Added Use of 1.8 Titles
+* More Configurable s
+* More Language Items
+* Nicer Look
+* Performance Boosts
+* Better Stock Adding/Subtracting
+* Bug Fixes
+* Other cool stuff that I can't think of
+
+* Erased all knowledge of The Event
+
+### v 1.2.0:
+* Multi-Version support, currently supports 1.7.9 - 1.7.10 (Do NOT Use 1.6.4 - 1.7.5)
+* Permissions
+* Command: /sremove
+* More Configurations
+* Cauldron Support
+* Squashed some bugs
+* And More!
+
+* Erased all knowledge of The Event
+
+### v 1.1.0:
+ * 1.7.9 & 1.7.10 Support
+ * Bug Fixes
+
+### v 1.0.0:
+ * Initial Release
