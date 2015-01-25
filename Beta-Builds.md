@@ -2,6 +2,34 @@
 
 During beta tests check back here for the latest beta.
 
-Latest Beta: None Yet :)
+Latest Beta: [1.5.0 Beta 1](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 
 Latest Release: [1.4.1](http://dev.bukkit.org/bukkit-plugins/better-shops/files/14-better-shops-v1-4-1/)
+
+### Changes since last Release:
+
+* GUI Language Translations
+
+* /bs language
+
+* perm: bettershops.command.language
+
+* /bs open <Shop>
+
+* perm: bettershops.command.open
+
+* Change perm: bettershops.shop.config -> bettershops.command.config
+
+* perm: bettershops.shop.break
+
+* More NPCs
+
+* perm: bettershops.npc.*
+
+* perm: bettershops.npc.NAME
+
+* MCStats Metrics - Configurable
+
+* Transaction History
+
+* MASSIVE TPS increase
