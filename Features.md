@@ -16,7 +16,7 @@ Better Shops has a wide variety of features including:
 
 * Easily change Price, Stocks, Amounts, and other configurations in game
 
-* Support for Enchantments, Custom names, Lore, Potions, Player heads, and Item data (Ex: Wool color)
+* Support for Enchantments, Custom names, Lore, Potions, Player heads, Item data (Ex: Wool color), and more!
 
 * No messy configuration files!
 
