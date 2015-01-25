@@ -12,6 +12,8 @@ Better Shops has a wide variety of features including:
 
 * In-game Configuration Editor
 
+* Shop Transaction History
+
 * Easily change Price, Stocks, Amounts, and other configurations in game
 
 * Support for Enchantments, Custom names, Lore, Potions, Player heads, and Item data (Ex: Wool color)
