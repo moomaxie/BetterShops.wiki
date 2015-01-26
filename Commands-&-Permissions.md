@@ -1,16 +1,16 @@
 # Commands
 
-### /bs Config
+### /bs config
 * Permission: bettershops.command.config
 * Default: op
 * Description: Opens the Better Shops in-game Configuration Editor
 
-### /bs Language
+### /bs language
 * Permission: bettershops.command.language
 * Default: op
 * Description: Opens the Better Shops in-game Language Editor
 
-### /bs Open <Shop>
+### /bs open <Shop>
 * Permission: bettershops.command.open
 * Default: op
 * Description: Opens any shop
