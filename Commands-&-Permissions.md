@@ -1,5 +1,10 @@
 # Commands
 
+### /bs info
+* Permission: none
+* Default: true
+* Description: Displays the plugin's version and shop information
+
 ### /bs config
 * Permission: bettershops.command.config
 * Default: op
