@@ -31,6 +31,8 @@ If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plug
 
 * perm: bettershops.command.open
 
+* /bs info
+
 * Change perm: bettershops.shop.config -> bettershops.command.config
 
 * perm: bettershops.shop.break
