@@ -6,22 +6,18 @@ During beta tests check back here for the latest beta.
 
 If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
-## Latest Beta: [1.5.0 Beta 8](https://www.dropbox.com/s/9ypo75yaevc90ev/BetterShops%20Beta%208.zip?dl=0)
+## Latest Beta: [1.5.0 Beta 9](https://www.dropbox.com/s/hezyt1fqndtudxh/BetterShops%20Beta%209.zip?dl=0)
 ## Latest Release: [1.4.1](http://dev.bukkit.org/bukkit-plugins/better-shops/files/14-better-shops-v1-4-1/)
 
 ### Changes since last Beta
 
-* Fixed Lores not working (finally)
+* Maximum of 16 chars. for shop names
 
-* Added more GUI messages to the language files (will need to remove files in order to update)
+* Maximum of 26 chars. for shop descriptions
 
-* Added two more configurables (will need to remove config.yml in order to update)
+* Fixed the exiting of Arrangement Mode
 
-* Maximum of 18 char. for shop descriptions
-
-* Shop keepers must have logged onto the server in order to be added
-
-* Other fixes
+* Put a limit on the amount of times "Clear History" can be used
 
 ### Changes since last Release:
 
@@ -42,6 +38,12 @@ If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plug
 * perm: bettershops.shop.break
 
 * More NPCs
+
+* Maximum of 16 chars. for shop names
+
+* Maximum of 26 chars. for shop descriptions
+
+* Added "default price" configurable
 
 * perm: bettershops.npc.*
 
