@@ -11,6 +11,10 @@ If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plug
 
 ### Changes since last Beta
 
+* Language/config files now save previous information when changing
+
+* Language/config files now change with each new beta
+
 * Prices are no longer displayed in scientific notation
 
 * Amounts to be sold now have a maximum of 2304 (maximum number of stacks a player can carry)
