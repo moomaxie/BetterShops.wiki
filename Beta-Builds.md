@@ -6,34 +6,16 @@ During beta tests check back here for the latest beta.
 
 If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
-## Latest Beta: [1.5.0 Beta 12](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.5.0 Beta 13](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.4.1](http://dev.bukkit.org/bukkit-plugins/better-shops/files/14-better-shops-v1-4-1/)
 
 ### Changes since last Beta
 
-* Language/config files now save previous information when changing
+* Added option to set Maximum price
 
-* Language/config files now change with each new beta
+* Fixed weird comma thing for some prices (NumberFormatException)
 
-* Prices are no longer displayed in scientific notation
-
-* Amounts to be sold now have a maximum of 2304 (maximum number of stacks a player can carry)
-
-* Prices/Amounts can no longer be negative
-
-* Can no longer add duplicate Shop Keepers
-
-* Fixed shop descriptions not checking for proper length
-
-* Added a button to return to shop after conducting a search
-
-* Fixed lores switching when searching for items
-
-* Prices now round to 2 decimal places when buying
-
-* Fixed Add/Removing items to cart not working
-
-* Set up for the new item storage system (not yet noticeable/released)
+* More work on the new Item Storage system (not released)
 
 ### Changes since last Release:
 
@@ -48,6 +30,8 @@ If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plug
 * perm: bettershops.command.open
 
 * /bs info
+
+* Files now save/change with each new update
 
 * Change perm: bettershops.shop.config -> bettershops.command.config
 
@@ -70,3 +54,5 @@ If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plug
 * Transaction History
 
 * MASSIVE TPS increase
+
+* Tons of new configurables
