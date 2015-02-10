@@ -6,16 +6,16 @@ During beta tests check back here for the latest beta.
 
 If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
-## Latest Beta: [1.5.0 Beta 13](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.5.0 Beta 14](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.4.1](http://dev.bukkit.org/bukkit-plugins/better-shops/files/14-better-shops-v1-4-1/)
 
 ### Changes since last Beta
 
-* Added option to set Maximum price
-
 * Fixed weird comma thing for some prices (NumberFormatException)
 
-* More work on the new Item Storage system (not released)
+* Fixed ability to create multiple shops on the same chest
+
+* Fixed messages.yml not updating correctly sometimes
 
 ### Changes since last Release:
 
