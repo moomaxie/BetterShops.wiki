@@ -2,9 +2,13 @@
 
 **BETA TESTING IS LIVE**
 
-During beta tests check back here for the latest beta.
+Current Betas being used (Just for fun):
 
-If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
+![](http://i.mcstats.org/BetterShops/Beta+users.borderless.png)
+
+More statistics can be found [here](http://mcstats.org/plugin/BetterShops)
+
+####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
 ## Latest Beta: [1.5.0 Beta 15](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.4.1](http://dev.bukkit.org/bukkit-plugins/better-shops/files/14-better-shops-v1-4-1/)
