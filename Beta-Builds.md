@@ -10,28 +10,20 @@ More statistics can be found [here](http://mcstats.org/plugin/BetterShops)
 
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
-## Latest Beta: [1.5.0 Beta 15](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.5.0 Beta 16](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.4.1](http://dev.bukkit.org/bukkit-plugins/better-shops/files/14-better-shops-v1-4-1/)
 
 ### Changes since last Beta
 
-* Fixed prices rounding to 0
+* Fixed the rounding issues with the checkout cart & changing the price
 
-* Fixed UseOnClose not working
+* "UseChest" configurable now determines if players can create a Double Chest if one of them is already a shop
 
-* Fixed ability to go between Adding to Cart and Buy item pages
+* All transactions are now logged in a separate file that cannot be erased in-game
 
-* Added a cancel button to Add to Cart page
+* Fixed prices being wrong in the transaction files when multiple items are bought
 
-* Fixed another NumberFormatException
-
-* Fixed Return button for searches
-
-* Added ability to check if prices are changed during buying process to prevent fraud
-
-* Added configurable to allow Shop Owners to use the shop chest as a real chest
-
-* Fixed adding a second shop to a chest taking money using the Creation Cost
+* When changing the Sign Lines from in-game with the language editor (/bs language), all signs on shop chests change as well.
 
 ### Changes since last Release:
 
