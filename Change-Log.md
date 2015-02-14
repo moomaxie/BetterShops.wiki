@@ -1,3 +1,25 @@
+### v1.5.0:
+* GUI Language Translations
+* /bs language
+* perm: bettershops.command.language
+* /bs open <Shop>
+* perm: bettershops.command.open
+* /bs info
+* Files now save/change with each new update
+* Change perm: bettershops.shop.config -> bettershops.command.config
+* perm: bettershops.shop.break
+* More NPCs
+* Maximum of 16 chars. for shop names
+* Maximum of 26 chars. for shop descriptions
+* Added "default price" configurable
+* perm: bettershops.npc.*
+* perm: bettershops.npc.NAME
+* MCStats Metrics - Configurable
+* Transaction History
+* MASSIVE TPS increase
+* Tons of new configurables
+* and much more!
+
 ### v1.4.1:
 * WorldGuard add-on
 * NPCs can now spawn in regions with mob-spawning disabled (WorldGuard)
