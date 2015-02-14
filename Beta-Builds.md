@@ -1,23 +1,13 @@
 # Beta Builds
 
-**BETA TESTING IS LIVE**
+**BETA TESTING IS NOW CLOSED**
 
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
-## Latest Beta: [1.5.0 Beta 16](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
-## Latest Release: [1.4.1](http://dev.bukkit.org/bukkit-plugins/better-shops/files/14-better-shops-v1-4-1/)
+## Latest Beta: closed
+## Latest Release: [1.5.0](http://dev.bukkit.org/bukkit-plugins/better-shops/files/16-better-shops-v1-5-0-for-wg-6-0/)
 
 ### Changes since last Beta
-
-* Fixed the rounding issues with the checkout cart & changing the price
-
-* "UseChest" configurable now determines if players can create a Double Chest if one of them is already a shop
-
-* All transactions are now logged in a separate file that cannot be erased in-game
-
-* Fixed prices being wrong in the transaction files when multiple items are bought
-
-* When changing the Sign Lines from in-game with the language editor (/bs language), all signs on shop chests change as well.
 
 ### Changes since last Release:
 
