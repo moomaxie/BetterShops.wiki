@@ -20,6 +20,8 @@
 * Tons of new configurables
 * and much more!
 
+* Erased all knowledge of The Event
+
 ### v1.4.1:
 * WorldGuard add-on
 * NPCs can now spawn in regions with mob-spawning disabled (WorldGuard)
