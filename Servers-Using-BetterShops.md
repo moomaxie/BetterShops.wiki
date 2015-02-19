@@ -2,7 +2,7 @@
 
 ### [Pantheria](http://pantheria.eu/) - pantheria.maxc.pl
 
-### [SilverTowers](www.skgaming.net?) - mc.skgaming.net
+### [Silver Towers](www.skgaming.net?) - mc.skgaming.net
 
 ### [Bitcubes](http://bitcubes.org/) - play.bitcubes.org
 
