@@ -2,7 +2,7 @@
 
 ### [Pantheria](http://pantheria.eu/) - pantheria.maxc.pl
 
-### [SilverTowers](http://www.planetminecraft.com/server/silvertowers-274-nogriefnocheat/) - mc.skgaming.net
+### [SilverTowers](www.skgaming.net) - mc.skgaming.net
 
 ### [Bitcubes](http://bitcubes.org/) - play.bitcubes.org
 
