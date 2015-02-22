@@ -4,6 +4,12 @@
 
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
+# WARNING!!
+# Alpha builds have a high chance of containing devastating bugs
+# Please make backups/copies of the server files in order to not lose information
+# It is not suggested to use these builds on an open server
+# These are mainly for testing purposes and will help fix bugs in future development
+
 ## Latest Alpha: [1.6.0 Alpha 1](https://www.dropbox.com/s/yzpj2xh67lq9yvp/BetterShopsAlpha.zip?dl=0)
 ## Latest Beta: closed
 ## Latest Release: [1.5.0](http://dev.bukkit.org/bukkit-plugins/better-shops/files/16-better-shops-v1-5-0-for-wg-6-0/)
