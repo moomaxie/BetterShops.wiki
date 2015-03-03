@@ -10,11 +10,27 @@
 #### It is not suggested to use these builds on an open server
 #### These are mainly for testing purposes and will help fix bugs in future development
 
-## Latest Alpha: [1.6.0 Alpha 1](https://www.dropbox.com/s/yzpj2xh67lq9yvp/BetterShopsAlpha.zip?dl=0)
+## Latest Alpha: [1.6.0 Alpha 2](https://www.dropbox.com/s/yzpj2xh67lq9yvp/BetterShopsAlpha.zip?dl=0)
 ## Latest Beta: closed
 ## Latest Release: [1.5.3](http://dev.bukkit.org/bukkit-plugins/better-shops/files/22-better-shops-v1-5-3-for-wg-6-0/)
 
-### Changes since last Beta
+### Changes since last Alpha
+
+* Better TPS and loading times
+
+* Added ability to make transactions configurable
+
+* Fixed the loading of shops and shop conversion
+
+* Fixed the non-openable shop bug
+
+* Fixed Switching between NPC-Hologram shop bug
+
+* Fixed loading NPC/Holo shops
+
+* Fixed '/bs config' configurations
+
+* Other various bug fixes
 
 ### Changes since last Release:
 
