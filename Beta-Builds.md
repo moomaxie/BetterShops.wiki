@@ -10,27 +10,29 @@
 #### It is not suggested to use these builds on an open server
 #### These are mainly for testing purposes and will help fix bugs in future development
 
-## Latest Alpha: [1.6.0 Alpha 2](https://www.dropbox.com/s/yzpj2xh67lq9yvp/BetterShopsAlpha.zip?dl=0)
+## Latest Alpha: [1.6.0 Alpha 3](https://www.dropbox.com/s/yzpj2xh67lq9yvp/BetterShopsAlpha.zip?dl=0)
 ## Latest Beta: closed
 ## Latest Release: [1.5.5](http://dev.bukkit.org/bukkit-plugins/better-shops/files/28-better-shops-v1-5-5-for-wg-6-0-and-higher/)
 
 ### Changes since last Alpha
 
-* Better TPS and loading times
+* Updated to 1.8.3 (now 1.7.9-1.8.3)
 
-* Added ability to make transactions configurable
+* Fixed issues with 1.7.10
 
-* Fixed the loading of shops and shop conversion
+* Updated to coincide with the changes in 1.5.5
 
-* Fixed the non-openable shop bug
+* Faster shop loading and deletion times
 
-* Fixed Switching between NPC-Hologram shop bug
+* Fixed Lag when using regular chests
 
-* Fixed loading NPC/Holo shops
+* Fixed messages that appeared when using regular chests
 
-* Fixed '/bs config' configurations
+* Updated /sremove to delete Holographic Shops
 
-* Other various bug fixes
+* Fixed deletion time on /sremove
+
+* Various other fixes
 
 ### Changes since last Release:
 
