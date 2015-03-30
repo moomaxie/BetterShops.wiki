@@ -1,0 +1,19 @@
+At long last BetterShops can now be managed outside the server.. How you may ask?
+
+With the new BetterShops Editor!
+
+# Download
+
+### Latest version: [1.0](https://www.dropbox.com/s/qszd6kydom9l54l/Better%20Shops%20Editor.jar?dl=0)
+
+## A tutorial should be up on this page shortly...
+
+For now just download and double click the .jar file.
+
+DO NOT PUT IN /plugins FOLDER!!
+
+This is not a plugin, it is a program.
+
+To use click the search button and locate the "BetterShops" folder in your plugins directory.
+
+After that it should be self-explanatory.
