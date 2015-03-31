@@ -18,6 +18,8 @@
 
 * Permission: bettershops.command.update
 
+* Other fixes
+
 ### Changes since last Release:
 
 * New Shop Storage System
