@@ -28,6 +28,8 @@
 
 * Live Economy
 
+* Added a Sell All option
+
 * Permission: bettershops.shop.liveeco
 
 * Added Live Economy Language File
