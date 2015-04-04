@@ -5,20 +5,26 @@
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
 ## Latest Alpha: closed
-## Latest Beta: [1.6.0 Beta 4](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.6.0 Beta 5](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.5.5](http://dev.bukkit.org/bukkit-plugins/better-shops/files/28-better-shops-v1-5-5-for-wg-6-0-and-higher/)
 
 ### Changes since last Beta
 
-* Possibly fixed the bug with NPCs becoming normal
+* Added Pig NPC
 
-* Added ability for the plugin to be updated externally (for the external program)
+* Fixed problems with NPCs returning to normal
 
-* Added /bs update
+* Improved performance when buying/selling items
 
-* Permission: bettershops.command.update
+* Improved performance with saving/loading transactions
 
-* Other fixes
+* Fixed a bug that added items to the shop when buying an item in server shop mode (very specific, I know)
+
+* Fixed issue with limits not being updated when removing shops
+
+* Fixed issue with Holo Shops not loading correctly
+
+* Removed the feature of global inflation (It wasn't necessary)
 
 ### Changes since last Release:
 
@@ -27,6 +33,8 @@
 * MySQL Support
 
 * Live Economy
+
+* Added Pig NPC
 
 * Added a Sell All option
 
