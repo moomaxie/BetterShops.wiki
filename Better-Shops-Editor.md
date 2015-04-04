@@ -6,7 +6,6 @@ With the new BetterShops Editor!
 
 ### Latest version: [1.0](https://www.dropbox.com/s/qszd6kydom9l54l/Better%20Shops%20Editor.jar?dl=0)
 
-### Recent Updates:
 ## Last update: April 4th 2015
 ### Changes:
 * Improved Performance
