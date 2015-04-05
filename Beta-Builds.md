@@ -5,28 +5,16 @@
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
 ## Latest Alpha: closed
-## Latest Beta: [1.6.0 Beta 6](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.6.0 Beta 7](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.5.5](http://dev.bukkit.org/bukkit-plugins/better-shops/files/28-better-shops-v1-5-5-for-wg-6-0-and-higher/)
 
 ### Changes since last Beta
 
-(Quick Re-Upload to fix the NPC issue)
+* Fixed error when opening NPC Shops that aren't Living Entities
 
-* Added Pig NPC
+* Fixed a error that was caused by the plugin "MaxBans" (not my plugin and not my fault, I had to readjust something so that the other plugin wouldn't cause the error)
 
-* Fixed problems with NPCs returning to normal
-
-* Improved performance when buying/selling items
-
-* Improved performance with saving/loading transactions
-
-* Fixed a bug that added items to the shop when buying an item in server shop mode (very specific, I know)
-
-* Fixed issue with limits not being updated when removing shops
-
-* Fixed issue with Holo Shops not loading correctly
-
-* Removed the feature of global inflation (It wasn't necessary)
+* Fixed ability to take paper out of anvil (caused by above error)
 
 ### Changes since last Release:
 
