@@ -28,6 +28,8 @@
 
 * Added a Sell All option
 
+* Added Item Blacklist
+
 * Permission: bettershops.shop.liveeco
 
 * Added Live Economy Language File
