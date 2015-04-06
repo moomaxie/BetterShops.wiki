@@ -5,16 +5,18 @@
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
 ## Latest Alpha: closed
-## Latest Beta: [1.6.0 Beta 7](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.6.0 Beta 8](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.5.5](http://dev.bukkit.org/bukkit-plugins/better-shops/files/28-better-shops-v1-5-5-for-wg-6-0-and-higher/)
 
 ### Changes since last Beta
 
-* Fixed error when opening NPC Shops that aren't Living Entities
+* Fixed shop descriptions acting like shop creation when using anvils.
 
-* Fixed a error that was caused by the plugin "MaxBans" (not my plugin and not my fault, I had to readjust something so that the other plugin wouldn't cause the error)
+* Fixed /bs list not updated on shop create/delete
 
-* Fixed ability to take paper out of anvil (caused by above error)
+* Fixed errors on /sremove
+
+* Fixed prevention of creating multiple shops
 
 ### Changes since last Release:
 
