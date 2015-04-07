@@ -5,10 +5,12 @@
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
 ## Latest Alpha: closed
-## Latest Beta: [1.6.0 Beta 8](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.6.0 Beta 8](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0) Re-upload
 ## Latest Release: [1.5.5](http://dev.bukkit.org/bukkit-plugins/better-shops/files/28-better-shops-v1-5-5-for-wg-6-0-and-higher/)
 
 ### Changes since last Beta
+
+(Re-Uploaded to fix two small errors that occurred if a player didn't have any shops previously created)
 
 * Fixed shop descriptions acting like shop creation when using anvils.
 
