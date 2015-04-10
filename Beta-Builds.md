@@ -5,12 +5,18 @@
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
 ## Latest Alpha: closed
-## Latest Beta: [1.6.0 Beta 9](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.6.0 Beta 10](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.5.5](http://dev.bukkit.org/bukkit-plugins/better-shops/files/28-better-shops-v1-5-5-for-wg-6-0-and-higher/)
 
 ### Changes since last Beta
 
-* Fixed some bugs that arose, nothing to major
+* Added a Sell Limit (Limit the amount of items people can sell to you)
+
+* Fixed Bugs with the AnvilGUI
+
+* No longer have to have a stock > 0 to use infinite stock.
+
+* Other fixes
 
 ### Changes since last Release:
 
