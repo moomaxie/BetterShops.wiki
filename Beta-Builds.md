@@ -5,18 +5,16 @@
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
 ## Latest Alpha: closed
-## Latest Beta: [1.6.0 Beta 10](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
+## Latest Beta: [1.6.0 Beta 11](https://www.dropbox.com/s/46z1x5yrslzpt91/BetterShops%20Beta%20Build.zip?dl=0)
 ## Latest Release: [1.5.5](http://dev.bukkit.org/bukkit-plugins/better-shops/files/28-better-shops-v1-5-5-for-wg-6-0-and-higher/)
 
 ### Changes since last Beta
 
-* Added a Sell Limit (Limit the amount of items people can sell to you)
+* Possible fix for NPCs not loading properly
 
-* Fixed Bugs with the AnvilGUI
+* Changed most of the code relating to loading NPCs (in accordance to above)
 
-* No longer have to have a stock > 0 to use infinite stock.
-
-* Other fixes
+* It has begun...
 
 ### Changes since last Release:
 
@@ -29,6 +27,8 @@
 * Added Pig NPC
 
 * Added a Sell All option
+
+* Added a Sell Limit
 
 * Added Item Blacklist
 
