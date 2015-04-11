@@ -1,5 +1,7 @@
 # Developer API
 
+Updated for 1.6.0 release
+
 ## How to add BetterShops as a dependency to your plugin
 
 In whatever IDE you use make sure to add the "BetterShops.jar" to you libraries!
