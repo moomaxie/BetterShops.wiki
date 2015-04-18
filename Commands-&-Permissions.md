@@ -84,6 +84,10 @@
 * description: Allows ability to use Live Economy
 * default: true
 
+### bettershops.shop.arrange:
+* description: Allows ability to arrange shops
+* default: true
+
 ### bettershops.shop.holograms:
 * description: Allows ability to create Holographic Shops
 * default: op
