@@ -10,6 +10,11 @@
 * Default: op
 * Description: Opens the Better Shops in-game Configuration Editor
 
+### /bs blacklist
+* Permission: bettershops.command.blacklist
+* Default: op
+* Description: Opens the item blacklist editor
+
 ### /bs language
 * Permission: bettershops.command.language
 * Default: op
@@ -19,6 +24,11 @@
 * Permission: bettershops.command.open
 * Default: op
 * Description: Opens any shop
+
+### /bs list <Shop>
+* Permission: -
+* Default: true
+* Description: lists the shops for a player
 
 ### /sremove
 * Permission: bettershops.command.remove
@@ -62,6 +72,22 @@
 * description: Allows ability to bypass creation costs
 * default: op
 
+### bettershops.shop.break:
+* description: Allows ability to break shops
+* default: op
+
+### bettershops.shop.break
+* description: Allows ability to bypass creation costs
+* default: op
+
+### bettershops.shop.liveeco:
+* description: Allows ability to use Live Economy
+* default: true
+
+### bettershops.shop.holograms:
+* description: Allows ability to create Holographic Shops
+* default: op
+
 ### bettershops.command.*
 * description: Access to all BetterShops Commands
 * default: op
@@ -95,6 +121,9 @@
 * default: op
 
 ### bettershops.npc.ocelot
+* default: op
+
+### bettershops.npc.pig:
 * default: op
 
 ### bettershops.npc.pigzombie
