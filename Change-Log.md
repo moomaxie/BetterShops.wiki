@@ -1,3 +1,31 @@
+### v1.6.0:
+* New Shop Storage System
+* Live Economy
+* Added Pig NPC
+* Added a Sell All option
+* Added a Sell Limit
+* Added Item Blacklist
+* Permission: bettershops.shop.liveeco
+* Added Live Economy Language File
+* Added configuration to use Live Economy
+* Holographic Displays support
+* Holographic Shops
+* Permission: bettershops.shop.hologram
+* Added configuration to use Holographic Shops
+* Added ability for the plugin to be updated externally (for the external program)
+* Added /bs update
+* Permission: bettershops.command.update
+* Updated the NPC creation process to allow for more customization
+* Fixed any/all Shop Rearrangement bugs
+* Permission: bettershops.shop.arrange
+* Took away page limit
+* There is now an infinite amount of shop pages
+* Jar files can now be renamed
+* Other hidden features
+* Other bug fixes
+
+* Erased all knowledge of The Event
+
 ### v1.5.0:
 * GUI Language Translations
 * /bs language
