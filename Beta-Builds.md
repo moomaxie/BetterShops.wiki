@@ -60,4 +60,4 @@
 
 * Other hidden features
 
-* Minor bug fixes
+* Other bug fixes
