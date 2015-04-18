@@ -6,7 +6,7 @@
 
 ## Latest Alpha: closed
 ## Latest Beta: closed
-## Latest Release: [1.5.5](http://dev.bukkit.org/bukkit-plugins/better-shops/files/28-better-shops-v1-5-5-for-wg-6-0-and-higher/)
+## Latest Release: [1.6.0](http://dev.bukkit.org/bukkit-plugins/better-shops/files/30-better-shops-v1-6-0-for-wg-6-0/)
 
 ### Changes since last Beta
 
@@ -15,8 +15,6 @@
 ### Changes since last Release:
 
 * New Shop Storage System
-
-* MySQL Support
 
 * Live Economy
 
