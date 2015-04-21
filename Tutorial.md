@@ -4,11 +4,11 @@
 
 View the Advanced tutorial video [here](https://www.youtube.com/watch?v=ajQyo1EzQjY)
 
-Here are some basic tutorials on how to create/use shops:
+### Here are some basic tutorials on how to create/use shops:
 
-Video by [Maginka](https://www.youtube.com/watch?v=ouq0Nv3TXo4)
+* Video by [Maginka](https://www.youtube.com/watch?v=ouq0Nv3TXo4)
 
-Video by [HazardousMouse](https://www.youtube.com/watch?v=orbRDJbxhgM)
+* Video by [HazardousMouse](https://www.youtube.com/watch?v=orbRDJbxhgM)
 
 ## Text Tutorial
 
