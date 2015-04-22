@@ -96,6 +96,20 @@
 * description: Access to all BetterShops Commands
 * default: op
 
+### bettershops.buy.*
+* description: Access to buy all items
+* default: true
+
+### bettershops.sell.*
+* description: Access to sell all items
+* default: true
+
+### bettershops.buy.<Material>
+* description: Access to buy a certain item
+
+### bettershops.sell.<Material>
+* description: Access to sell a certain item
+
 ### bettershops.npc.*
 * description: Access to all NPC types
 * default: op
