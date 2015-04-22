@@ -104,10 +104,10 @@
 * description: Access to sell all items
 * default: true
 
-### bettershops.buy.<Material>
+### bettershops.buy.ITEM
 * description: Access to buy a certain item
 
-### bettershops.sell.<Material>
+### bettershops.sell.ITEM
 * description: Access to sell a certain item
 
 ### bettershops.npc.*
