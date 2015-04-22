@@ -25,8 +25,8 @@
 * Default: op
 * Description: Opens any shop
 
-### /bs list <Shop>
-* Permission: -
+### /bs list <Player>
+* Permission: bettershops.command.list
 * Default: true
 * Description: lists the shops for a player
 
