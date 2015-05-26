@@ -1,6 +1,6 @@
 # Developer API
 
-Updated for 1.6.0 release
+Updated for 1.6.0 releas
 
 ## How to add BetterShops as a dependency to your plugin
 
