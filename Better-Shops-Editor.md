@@ -2,6 +2,8 @@ At long last BetterShops can now be managed outside the server.. How you may ask
 
 With the new BetterShops Editor!
 
+## CURRENTLY DOES NOT WORK WITH THE 2.0 ALPHAS
+
 # Download
 
 ### Latest version: [1.0](https://www.dropbox.com/s/qszd6kydom9l54l/Better%20Shops%20Editor.jar?dl=0)
