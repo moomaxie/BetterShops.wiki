@@ -7,7 +7,7 @@
 ## NOTE:
 ## THESE ARE ALPHA BUILDS, THEY WILL CONTAIN BUGS AND MAY CRASH YOUR SERVER. THEY ARE TO BE USED AS TESTING PURPOSES ONLY TO HELP AID ME IN FINDING BUGS. PLEASE MAKE BACKUPS OF THE SHOP FILES.
 
-## Latest Alpha: [2.0](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
+## Latest Alpha: [2.0 Alpha 1](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Beta: closed
 ## Latest Release: [1.6.0](http://dev.bukkit.org/bukkit-plugins/better-shops/files/30-better-shops-v1-6-0-for-wg-6-0/)
 
