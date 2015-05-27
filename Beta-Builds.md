@@ -9,7 +9,7 @@
 
 ## Latest Alpha: [2.0 Alpha 1](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Beta: closed
-## Latest Release: [1.6.0](http://dev.bukkit.org/bukkit-plugins/better-shops/files/30-better-shops-v1-6-0-for-wg-6-0/)
+## Latest Release: [1.6.4](http://dev.bukkit.org/bukkit-plugins/better-shops/files/38-better-shops-v1-6-4-for-wg-6-0/)
 
 ### Changes since last Beta
 
