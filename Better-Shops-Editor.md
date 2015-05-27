@@ -2,7 +2,7 @@ At long last BetterShops can now be managed outside the server.. How you may ask
 
 With the new BetterShops Editor!
 
-## CURRENTLY DOES NOT WORK WITH THE 2.0 ALPHAS
+## CURRENTLY DOES NOT WORK WITH THE 2.0 ALPHA BUILDS
 
 # Download
 
