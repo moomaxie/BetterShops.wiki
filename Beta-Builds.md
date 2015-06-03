@@ -9,7 +9,7 @@
 
 ## 2.0 Builds are not compatible with lower versions. After updating there is no going back... Please make backups if you wish to return to 1.6.4.
 
-## Latest Alpha: [2.0 Alpha 6](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
+## Latest Alpha: [2.0 Alpha 7](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Beta: closed
 ## Latest Release: [1.6.4](http://dev.bukkit.org/bukkit-plugins/better-shops/files/38-better-shops-v1-6-4-for-wg-6-0/)
 
@@ -17,7 +17,7 @@
 
 * Fixed issue with adding items when using Files
 
-* Fixed issue when loading shops causing the plugin to disable
+* Fixed changing shop color when using Files
 
 
 ### Changes since last Release:
