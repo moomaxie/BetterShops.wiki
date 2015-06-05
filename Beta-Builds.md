@@ -9,13 +9,13 @@
 
 ## 2.0 Builds are not compatible with lower versions. After updating there is no going back... Please make backups if you wish to return to 1.6.4.
 
-## Latest Alpha: [2.0 Alpha 8](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
+## Latest Alpha: [2.0 Alpha 9](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Beta: closed
 ## Latest Release: [1.6.4](http://dev.bukkit.org/bukkit-plugins/better-shops/files/38-better-shops-v1-6-4-for-wg-6-0/)
 
 ### Changes since last Beta
 
-* Fixed issue with loading shops
+* Fixed startup error when loading Sign Shops
 
 
 ### Changes since last Release:
