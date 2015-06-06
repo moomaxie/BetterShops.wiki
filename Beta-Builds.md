@@ -1,21 +1,18 @@
 # Beta Builds
 
-**ALPHA TESTING IS NOW OPEN**
+**BETA TESTING IS NOW OPEN**
 
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
-## NOTE:
-## THESE ARE ALPHA BUILDS, THEY WILL CONTAIN BUGS AND MAY CRASH YOUR SERVER. THEY ARE TO BE USED AS TESTING PURPOSES ONLY TO HELP AID ME IN FINDING BUGS. PLEASE MAKE BACKUPS OF THE SHOP FILES.
-
 ## 2.0 Builds are not compatible with lower versions. After updating there is no going back... Please make backups if you wish to return to 1.6.4.
 
-## Latest Alpha: [2.0 Alpha 9](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
-## Latest Beta: closed
+## Latest Alpha: closed
+## Latest Beta: [2.0 Beta 1](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Release: [1.6.4](http://dev.bukkit.org/bukkit-plugins/better-shops/files/38-better-shops-v1-6-4-for-wg-6-0/)
 
 ### Changes since last Beta
 
-* Fixed startup error when loading Sign Shops
+* Fixed deleted shops being opened when a sign is place in the same location.
 
 
 ### Changes since last Release:
