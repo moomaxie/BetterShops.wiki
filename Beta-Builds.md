@@ -16,7 +16,7 @@
 
 * Added Permission: bettershops.edit.*
 
-* Added Permission: bettershops.edit.<Shop>
+* Added Permission: bettershops.edit.SHOP
 
 * Removed Permission: bettershops.shop.buy and bettershops.shop.sell
 
