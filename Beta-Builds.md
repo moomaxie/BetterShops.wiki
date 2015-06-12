@@ -7,16 +7,14 @@
 ## 2.0 Builds are not compatible with lower versions. After updating there is no going back... Please make backups if you wish to return to 1.6.4.
 
 ## Latest Alpha: closed
-## Latest Beta: [2.0 Beta 4](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
+## Latest Beta: [2.0 Beta 5](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Release: [1.6.4](http://dev.bukkit.org/bukkit-plugins/better-shops/files/38-better-shops-v1-6-4-for-wg-6-0/)
 
 ### Changes since last Beta
 
-* Fixed the /bs Update command
+* Fixed Live Economy
 
-* /bs info now shops Sign Shops
-
-* Prepared for release
+* Fixed some errors that arose
 
 
 ### Changes since last Release:
@@ -40,6 +38,8 @@
 * Added MySQL Support (finally)
 
 * Now supports Minecraft 1.7.9 - 1.8.6
+
+* Removed /sremove (replaced with /bs remove)
 
 * Improved Item Searching
 
