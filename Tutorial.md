@@ -58,3 +58,6 @@ OR
 [![Gyazo](http://i.gyazo.com/9f5b9f950bcfda8a5e6f54afb1a9e9d1.png)](http://gyazo.com/9f5b9f950bcfda8a5e6f54afb1a9e9d1)
 
 Done!
+
+## Sign Shops
+Click [HERE](https://github.com/moomaxie/BetterShops/wiki/Sign-Shops) to learn about Sign Shops.
