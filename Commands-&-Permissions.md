@@ -30,7 +30,7 @@
 * Default: true
 * Description: lists the shops for a player
 
-### /sremove
+### /bs remove <Shop>
 * Permission: bettershops.command.remove
 * Default: true
 * Description: Removes a shop if they are the owner
@@ -42,7 +42,6 @@
 
 ### bettershops.shop.create
 * description: Allows you to create shops
-* default: true
 
 ### bettershops.shop.buy
 * description: Allows you to buy items from shops
@@ -76,10 +75,6 @@
 * description: Allows ability to break shops
 * default: op
 
-### bettershops.shop.break
-* description: Allows ability to bypass creation costs
-* default: op
-
 ### bettershops.shop.liveeco:
 * description: Allows ability to use Live Economy
 * default: true
@@ -92,8 +87,24 @@
 * description: Allows ability to create Holographic Shops
 * default: op
 
+### bettershops.shop.blacklist:
+* description: Allows ability to bypass Blacklisted Items
+* default: op
+
+### bettershops.shop.playerblacklist:
+* description: Allows ability to bypass player blacklist
+* default: op
+
 ### bettershops.command.*
 * description: Access to all BetterShops Commands
+* default: op
+
+### bettershops.edit.*:
+* description: Allows ability to edit ALL Shops
+* default: op
+
+### bettershops.edit.<Shop>:
+* description: Allows ability to edit a shop
 * default: op
 
 ### bettershops.buy.*
