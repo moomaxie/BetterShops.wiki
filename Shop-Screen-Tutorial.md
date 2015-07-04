@@ -1,3 +1,5 @@
+## This page displays *most* of the menus/interfaces in the plugin
+
 [![Gyazo](http://i.gyazo.com/5d7b688080f0816206c6637d6421f3f6.png)](http://gyazo.com/5d7b688080f0816206c6637d6421f3f6)
 
 [![Gyazo](http://i.gyazo.com/176c46b5e778626dab0d31bb9ea73012.png)](http://gyazo.com/176c46b5e778626dab0d31bb9ea73012)
