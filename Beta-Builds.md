@@ -23,6 +23,8 @@
 
 * Added option to remove empty shops after x amount of days
 
+* Added new events for the API
+
 * Fixed page glitches
 
 * Fixed disappearing Holographic Shops
