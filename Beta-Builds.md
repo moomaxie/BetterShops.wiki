@@ -1,6 +1,6 @@
 # Beta Builds
 
-**BETA TESTING IS NOW CLOSED**
+**SNAPSHOT TESTING IS NOW OPEN**
 
 ####If you discover a Bug please PM me on [Bukkit](http://dev.bukkit.org/bukkit-plugins/better-shops/) or [Spigot](http://www.spigotmc.org/resources/better-shops.1758/)
 
