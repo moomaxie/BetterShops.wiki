@@ -7,7 +7,7 @@
 ## Latest Alpha: closed
 ## Latest Beta: closed
 ## Latest Snapshot: [Snapshot-2.1-1](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
-## Latest Release: [2.0](http://dev.bukkit.org/bukkit-plugins/better-shops/files/39-better-shops-v2-0/)
+## Latest Release: [2.0.9](http://dev.bukkit.org/bukkit-plugins/better-shops/files/50-better-shops-v2-0-9/)
 
 ### Changes since last Beta:
 
