@@ -148,9 +148,13 @@ The events are:
 - ShopCreateEvent
 - ShopDeleteEvent
 - NPCShopCreateEvent
-- ServerShopCreateEvent
 - ShopBuyItemEvent
 - ShopSellItemEvent
+
+2.1 introduces:
+- StockChangeEvent
+- PriceChangeEvent
+- AmountChangeEvent
 
 An example usage:
 
