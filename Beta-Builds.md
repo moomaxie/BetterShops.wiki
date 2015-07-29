@@ -6,16 +6,14 @@
 
 ## Latest Alpha: closed
 ## Latest Beta: closed
-## Latest Snapshot: [Snapshot-2.1-3](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
+## Latest Snapshot: [Snapshot-2.1-4](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Release: [2.0.9](http://dev.bukkit.org/bukkit-plugins/better-shops/files/50-better-shops-v2-0-9/)
 
 ### Changes since last Beta:
 
-* Fixed Buying Sell Economy price not updating
+* Fixed error when using /bs open on an invalid shop
 
-* Fixed ability to remove Keeper/Blacklist Players by clicking
-
-* Fixed some errors
+* Fixed some startup errors when using files
 
 
 ### Changes since last Release:
