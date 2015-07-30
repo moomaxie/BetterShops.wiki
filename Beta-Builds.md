@@ -6,14 +6,18 @@
 
 ## Latest Alpha: closed
 ## Latest Beta: closed
-## Latest Snapshot: [Snapshot-2.1-4](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
+## Latest Snapshot: [Snapshot-2.1-5](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Release: [2.0.9](http://dev.bukkit.org/bukkit-plugins/better-shops/files/50-better-shops-v2-0-9/)
 
 ### Changes since last Beta:
 
-* Fixed error when using /bs open on an invalid shop
+* Added more options for Custom Selling Prices
 
-* Fixed some startup errors when using files
+* Fixed MySQL error
+
+* Fixed Custom Selling Prices not working when using Files
+
+* Other fixes
 
 
 ### Changes since last Release:
