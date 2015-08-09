@@ -6,12 +6,12 @@
 
 ## Latest Alpha: closed
 ## Latest Beta: closed
-## Latest Snapshot: [2.1.1 Snapshot 4](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
+## Latest Snapshot: [2.1.1 Snapshot 5](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Release: [2.1.0](http://dev.bukkit.org/bukkit-plugins/better-shops/files/51-better-shops-v2-1-0/)
 
 ### Changes since last Beta:
 
-* Fixed problems with Citizens NPCs
+* Fixed more problems with Citizens NPCs
 
 
 
