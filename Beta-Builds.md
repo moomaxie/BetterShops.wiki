@@ -6,16 +6,14 @@
 
 ## Latest Alpha: closed
 ## Latest Beta: closed
-## Latest Snapshot: [2.1.1 Snapshot 2](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
+## Latest Snapshot: [2.1.1 Snapshot 3](https://www.dropbox.com/s/3000n6s5cjhiapm/BetterShops.jar?dl=0)
 ## Latest Release: [2.1.0](http://dev.bukkit.org/bukkit-plugins/better-shops/files/51-better-shops-v2-1-0/)
 
 ### Changes since last Beta:
 
-KNOWN BUG: Sometimes An additional NPC will spawn when a shop is in an unloaded chunk
+* Fixed previous bug of NPCs adding an addition NPC when in unloaded chunks
 
-* More Fixes for NPC Spawning
-
-* Fixed "Unable to Locate Sign"
+* Fixed a critical error for NPC shops that were not fully loaded
 
 
 
