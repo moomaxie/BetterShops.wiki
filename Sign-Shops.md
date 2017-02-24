@@ -1,38 +1,15 @@
 # How to create Sign Shops
 
-## To create a buy shop:
+## To create a shop:
 
-Type into sign attached to a chest:
+Place a sign on a chest and type this on it:
 
-    [Buy]
-    Material
-    Price
-    Amount​
 
-Example:
+[Shop]
 
-    [Buy]
-    Wood
-    50
-    64​
 
-Here you would buy 64 Wood for $50.
-
-## To create a sell shop:
-
-    [Sell]
-    Material
-    Price
-    Amount​
-
-Example:
-
-    [Sell]
-    Wood
-    50
-    64​
-
-Here you can sell 64 Wood for $50.
+This will create a shop which you can right click to open a GUI allowing
+you to completely edit the shop!
 
 ## You can place a ':' to signify a data value.
 
